@@ -1,0 +1,361 @@
+@@ -60,6 +60,7 @@
+   3232394554: 63403246
+   3321830712: 60498287
+   33289874: 33289874
++  335445304: 63152474
+   3359008057: 63263532
+   3359607096: 62804332
+   3373956408: 63117420
+@@ -1381,6 +1382,7 @@
+   BitLocker_ExclusiveHandleDiagnostics: 63961749
+   BitLocker_Improve_Backup_On_Resume_Logic: 62744735
+   BitLocker_KM_Public_Support: 60615953
++  BitLocker_KeyringRecoveryReason: 58181439
+   BitLocker_Limit_Num_RP_Per_Vol: 38109668
+   BitLocker_MetadataV21: 63946842
+   BitLocker_MetadataV3_TestHooks: 61244558
+@@ -1846,7 +1848,6 @@
+   CustomXamlUIDialog: 34037864
+   CxhWamLauncher: 43788167
+   D3D11ShaderAccessRestrictedResource: 50036719
+-  D3D12SodbV3Writing: 62340247
+   D3D12_RelaxedBackBufferWriteTracking: 59316945
+   D3DSCachePreopenConnections: 64038969
+   D3DShaderCacheRegistrationDisableV1SchemaBackCompat: 60978414
+@@ -1863,6 +1864,7 @@
+   DL63045623: 63045623
+   DLBleLagFixV2: 62695151
+   DLSDOCF2: 57576776
++  DMPushRenewalRetryReset: 64956080
+   DMPushTaskRetry: 61121506
+   DMSAClient: 45278002
+   DMSAKDC: 45277919
+@@ -2010,7 +2012,7 @@
+   DisableDigestSSO: 40796915
+   DisableDirectCompositionOfferReclaim: 56134111
+   DisableFeedbackHubTrace: 62227190
+-  DisableIARegKeyPerformanceFix: 64497818
++  DisableIARegKeyPerformanceFix: 0
+   DisableLanguageAdminFlowsBr: 59060918
+   DisableOobePostGamepassExperimentation: 56099628
+   DisableOobePostUserIntentExperimentation: 56099623
+@@ -2088,6 +2090,7 @@
+   ESim_WinRt_FixProviderIconLeak: 62985903
+   ETIPC: 63231602
+   EU4V2I: 0
++  EUIAnimationsWinNumUnglommedFix: 62733770
+   EUICCS_CSP_CONTINUED_RETRY: 43030451
+   EUSB2: 0
+   EUSB2_Deprecated: 0
+@@ -2513,7 +2516,6 @@
+   IncrementAttemptCountOnTransientError: 60441388
+   IndeterminateProgressState: 61478540
+   IndividualConflictsDialogTipTest: 60547019
+-  InfracastRtspTcpConnectionParametersSupport: 24807782
+   InitiateNTHPrivacyOnServer: 45067613
+   InkingWinMLReplat2: 60880690
+   InlineCredUI: 60982045
+@@ -2901,12 +2903,10 @@
+   NetworkDiagnosticChecks: 61458483
+   NetworkDiagnostics: 37110096
+   NetworkUXDesktopAppSupport: 61126251
+-  NetworkUX_BugFix_49660148: 49660148
+   NetworkUX_BugFix_54129968: 54129968
+   NetworkUX_BugFix_58965934: 58965934
+   NetworkUX_BugFix_59251242: 59251242
+   NetworkUX_BugFix_60217994: 60217994
+-  NetworkUX_BugFix_60522949: 60522949
+   NetworkUX_BugFix_60576440: 60576440
+   NetworkUX_BugFix_60895885: 60895885
+   NetworkUX_BugFix_61011739: 61011739
+@@ -2967,6 +2967,7 @@
+   OfflineScanRetry: 62187716
+   OmaDmClient_BackOff_Retry_ScheduledTask: 57312060
+   OmaDmClient_CheckForDisconnectedNetworkDuringBackOff: 46731456
++  OmaDmClient_PrivateKeyAccessCertRetry: 57321784
+   OmaDmSanitizeDevInfoXml: 61487651
+   OnDemandRefresh: 44466961
+   OneCopilotRemediation: 59302795
+@@ -3150,6 +3151,7 @@
+   PutDataPackageNullCheck: 62363965
+   QCDVCT: 58756634
+   QDPCF: 59197566
++  QSNetworkSpeedTest: 62148964
+   QoSInfoAPI: 40228159
+   QueueMitigationEnhancedMatching: 63903378
+   QueueSparkleIconAndPlaceHolderTextUpdate_DispatcherFix: 61085863
+@@ -3308,11 +3310,6 @@
+   RetrySaveFactsOnFailure: 60848971
+   ReturnConnectPolicyOnWUBlock: 61598252
+   ReverseConnectGraphicsCapsVersionBlock: 61592677
+-  RnR_APMToggling: 17363920
+-  RnR_MBB: 17246021
+-  RnR_PDPReset: 17595139
+-  RnR_PLDR: 17363942
+-  RnR_PnPDisableEnable: 17363926
+   RotateFrameToDetectFace: 26514007
+   RpcChatterReduction: 61284503
+   RulesEngine: 41121012
+@@ -3419,7 +3416,7 @@
+   Servicing_ApplyNoExceptGuardForVolumeRemove: 45186820
+   Servicing_ArpNetworkInstallLocation: 62566535
+   Servicing_AsyncAllowDrop_47476131: 47476131
+-  Servicing_AsyncMFTWrapper_merge_fix: 61812512
++  Servicing_AsyncMFTWrapper_merge_fix: 0
+   Servicing_AttestationSupportForECCAIK: 63185069
+   Servicing_AudioAECv2APOChainFailure: 61600966
+   Servicing_AudioApoMemLeakFix: 62440895
+@@ -3454,6 +3451,7 @@
+   Servicing_CameraAdvancedConfigReloadFix: 63108273
+   Servicing_CameraDShowEnumFilterDataFix: 63201627
+   Servicing_CameraMonitorTraceHardening: 63061258
++  Servicing_CameraPreStartDefaultConfig: 60150633
+   Servicing_CameraPreviewPinSelection: 62560061
+   Servicing_CameraSliderStepFix: 62763117
+   Servicing_Camera_MsPhotographyCanUnloadFix: 63583913
+@@ -3482,7 +3480,6 @@
+   Servicing_CopilotPBRMigration: 60219789
+   Servicing_CopilotPinCheckTaskbarNoPinnedList: 59688896
+   Servicing_CredUIReorderCancelOperations_25974254: 25974254
+-  Servicing_CtapTicketBypass: 56033610
+   Servicing_CustomActionsScopeReduction: 60182052
+   Servicing_DISM_AvoidDateTimeStringParsing: 54509270
+   Servicing_DISM_TearDownDismHostModule: 39245956
+@@ -3664,6 +3661,7 @@
+   Servicing_MIDI2StreamTextUtf8: 63497032
+   Servicing_MIDI2StringCharacterSets: 63496880
+   Servicing_MIDI2SynchronizedStart: 62408245
++  Servicing_MIDI2TimestampRounding: 64630632
+   Servicing_MIDI2TransportCommandJsonHardening: 63605345
+   Servicing_MIDI2UnicodeConversion: 63434249
+   Servicing_MIDI2VirtualDeviceClientEndpointInUse: 63614682
+@@ -3696,7 +3694,6 @@
+   Servicing_MSRC120066: 62538233
+   Servicing_MSRC121219: 62631964
+   Servicing_MSRC129638: 63261876
+-  Servicing_MSRC130187: 63289397
+   Servicing_MSRC131065: 63323921
+   Servicing_MSRC131587: 63351299
+   Servicing_MSRC131756: 63362667
+@@ -3790,7 +3787,7 @@
+   Servicing_PowerSupplyStatusWeakCharger: 63031643
+   Servicing_PreventAppwizRedirection: 61976421
+   Servicing_Print_SpoolerDeadlockFix: 58676754
+-  Servicing_ProtectedCodecSwitch: 50084915
++  Servicing_ProtectedCodecSwitch: 0
+   Servicing_PwrshShortcutTargetBoundsCheck: 62223421
+   Servicing_PwrshsipAuthenticodeBypass: 62809753
+   Servicing_QMRSettingsLogging: 57940569
+@@ -4154,7 +4151,6 @@
+   SystrayPBDT: 48525682
+   TCPIP_TcpUtilGetTempPath2: 62341802
+   TDX_LiveMigration: 53058573
+-  TDX_LiveMigration_ParallelVPTransfer: 62829229
+   TH62130225: 62272871
+   TIPForCheckpoint: 60131457
+   TIPForFrameworkUpdate: 59043483
+@@ -4519,7 +4515,6 @@
+   W365Boot_ManagedPCSettings_Display: 46225113
+   W365Boot_ManagedPCSettings_LocalBluetooth_Rejuv: 53146824
+   W365Boot_ManagedPCSettings_Sound: 46225055
+-  W365Boot_ManagedPCSettings_Sound_Rejuv: 53175691
+   W365Boot_ManagedPCSettings_SystemL1: 46412244
+   W365Boot_RetryAndReconnect: 45481077
+   W365Switch_Disconnect_and_Signout: 45350634
+@@ -4540,7 +4535,6 @@
+   WBSWVC: 55729153
+   WBWVLTA: 55899600
+   WFDServices_DeprecateNamespace: 62178808
+-  WFD_RtspTcpConnectionParametersSupport: 26086105
+   WFDiagnosticTracing: 16585608
+   WGCCaptureEngine: 57653548
+   WHFGA: 36911352
+@@ -4599,6 +4593,7 @@
+   Win32SignatureIdentity_BlockUnknownSystemProcesses: 62354463
+   Win32SignatureIdentity_MigrateExistingWin32: 61951445
+   Win32SignatureIdentity_ProcessCache: 62166706
++  Win32SignatureIdentity_SettingsListCertificateCheck: 64596605
+   WinAWinCBlockingInSingleAppKiosk: 62108514
+   WinDC_Logging_Improvement: 51621096
+   WinInitDiagnosticData: 61038455
+@@ -4643,8 +4638,6 @@
+   WinlogonNotifySubscriberRefactor: 57895682
+   WirelessDisplayConnectedIcon: 35408430
+   WlanNloOptimizations: 42966370
+-  WlansvcFuzzing: 52125550
+-  WlansvcFuzzingCleanups: 54240930
+   WnfSubscriptionCleanupFix: 59866461
+   WorkAroundItemsRepeaterChildNotFound: 23251613
+   WorkItemSelfReference: 59866640
+@@ -4676,7 +4669,6 @@
+   WuSettings_TelemetryUpdateActionButton: 63038391
+   WuSettings_UpdateListExpanderTelemetry: 62815803
+   WuSettings_UxProgressStartStop: 61099324
+-  Wwan_Test_ConfigTipTest: 60058828
+   WxhDisableToggleOnArrowKeys: 59383284
+   XAMLFileExplorerDragAndDrop: 12022907
+   XAMLFileExplorerSetWallpaperImage: 14012257
+@@ -5071,6 +5063,7 @@
+   MSRC102095_59446125: 59446125
+   MSRC102645_59830892: 59830892
+   MSRC102741_59872070: 59872070
++  MSRC102832_59898322: 59898322
+   MSRC102846_59904325: 59904325
+   MSRC102847_59904298: 59904298
+   MSRC102995_59955460: 59955460
+@@ -5370,6 +5363,7 @@
+   MSRC133201_63435071: 63435071
+   MSRC133620_63459891: 63459891
+   MSRC133671_65022771: 65022771
++  MSRC133707_63465534: 63465534
+   MSRC133934_63479394: 63479394
+   MSRC134009_63486292: 63486292
+   MSRC134190_63498596: 63498596
+@@ -5382,6 +5376,7 @@
+   MSRC139326_63740188: 63740188
+   MSRC139897_63768203: 63768203
+   MSRC139983_64176344: 64176344
++  MSRC140009_63773823: 63773823
+   MSRC140131_63778865: 63778865
+   MSRC140239_63785387: 63785387
+   MSRC141746_63847104: 63847104
+@@ -5655,7 +5650,6 @@
+   MSRC89363_52412383: 52412383
+   MSRC89505_52532487: 52532487
+   MSRC89701_52710088: 52710088
+-  MSRC89746_53385590: 53385590
+   MSRC89933_53163211: 53163211
+   MSRC89973_52944081: 52944081
+   MSRC90045_52998183: 52998183
+@@ -5681,7 +5675,6 @@
+   MSRC91488_54189412: 54189412
+   MSRC91505_54193805: 54193805
+   MSRC91507_54194237: 54194237
+-  MSRC91518_54195941: 54195941
+   MSRC91675_54305866: 54305866
+   MSRC91681_54313041: 54313041
+   MSRC91816_54369877: 54369877
+@@ -5928,6 +5921,11 @@
+   RetainFilesOnFailure: 19099921
+   RetireDDisplaySetDisplayModePrimary: 47647108
+   RetrieveEkCertRefactor: 31367822
++  RnR_APMToggling: 17363920
++  RnR_MBB: 17246021
++  RnR_PDPReset: 17595139
++  RnR_PLDR: 17363942
++  RnR_PnPDisableEnable: 17363926
+   RuleBasedNPSMCurrentSession: 6100785
+   RulerAngleSnap: 9139633
+   RulerSubPixel: 9139648
+@@ -6611,6 +6609,7 @@
+   BfsProcessAppxReparse: 62006436
+   BfsQueryOnlyAllowExecute: 62455796
+   BfsReadOnlyBrokerDenyCreate: 62380288
++  BfsReadOnlyDirectoryTraverse: 64940817
+   BfsRemoveDeleteList: 62696160
+   BfsRenameSourceCheck: 62056145
+   BfsStatOnly: 63593640
+@@ -6750,7 +6749,6 @@
+   DeviceEnumeration_AsyncOperationFix: 54503206
+   DeviceInventoryAvoidRegionSelectionDeletedPackages: 58407310
+   DisableAutoRotationOnGameHandheld: 59442499
+-  DisableHybridLinkedDeviceSupport: 56429743
+   DisableRecalcOverMonitorSleep: 61798161
+   DisableVmBusOpmSupport: 61026588
+   DisableXAMLAutoRCWWrapping: 59977050
+@@ -6805,6 +6803,7 @@
+   EnableIddCx112: 58945665
+   EnableOtsElevationToLaunchAppsViaProtocols: 43628864
+   EnablePTPRemoting: 55370208
++  EnableReadAccess: 62961321
+   EnableRunningHostedAppsWithAEA: 57261669
+   Enable_MCCS_V2_2_and_3: 56116349
+   EnrollAikWithMatchingEk: 62767346
+@@ -6974,6 +6973,7 @@
+   IddCxMonitorSetupHardwareCursor2: 61251298
+   IddCxSwapChainGetMoveRegionHints: 62271016
+   IddCxVmTimeoutMultiplier: 37928483
++  IddCx_D3D12SystemMemoryBuffers: 63458291
+   IddCx_ErrorInIfr: 43949887
+   IddCx_Fix_IndirectKmdMessageOrdering: 63173518
+   IddCx_Fix_UseFdoForModeCacheWorkItem: 62036359
+@@ -7081,6 +7081,7 @@
+   MediaQI2602: 59423145
+   MediaQI2605: 60711085
+   MediaQI2611: 62763789
++  MediaQI2702: 64636652
+   MercuryADEPTAppBackup: 41984359
+   MercuryADEPTDeviceMetaDataBackup: 43469028
+   MercuryADEPTUserIntentBackup: 44140851
+@@ -7097,7 +7098,6 @@
+   NCSI_Fix_PreventingProbeLoopInNonDS: 60573260
+   NCSI_Fix_UpdateBRootServerAddresses: 59671919
+   NDU_Mitigate_InterfaceStatsAccessViolation: 49334622
+-  NGCIsoInternalDeleteKeyUseAfterFreeAVFix: 54491558
+   NLM_Fix_AuthoritativePerInterfaceTlsAuthentication: 63655556
+   NLM_Fix_PreferActiveDirectoryNetworkName: 62176980
+   NTUSER_Compartment: 62353737
+@@ -7150,7 +7150,6 @@
+   PhoneProviders_Fix_FuzzingBugs: 57657109
+   PhysMonHandleDestroyFix: 57948662
+   PlatformBridgeAuthenticator: 64000028
+-  PluginAuthenticatorsPostGAFixes: 59178418
+   PopulateUpdatingPackageOriginOnMove: 61998758
+   PreferSecondScreenOnlyOnGameHandheld: 59442502
+   Preferred_Language_List_Fix: 54504857
+@@ -7248,6 +7247,7 @@
+   SendClientInfoOnAuthorizeRequest: 63367515
+   SendPairingChangedWnfIfIddIsPartOfDesktop: 58633995
+   Servicing_AdaptiveMediaSourceDiscontinuity: 50565440
++  Servicing_AdaptiveSource_CloseCancelledByteStream: 64955889
+   Servicing_AudioCaptureEffectsManager_MemLeakFix: 39168395
+   Servicing_BatteryHDRToggleFix: 63645371
+   Servicing_DLNA_NTLM_Updates: 61936418
+@@ -7315,6 +7315,7 @@
+   StateRepository_StartupBoostPriority: 61737937
+   StateRepository_StateTransitionEvents: 61545597
+   StateRepository_v7700: 62106726
++  StateRepository_v7800: 63316656
+   SteelixWarning26015: 56917810
+   StuckSnapBarFix: 62509037
+   SupportAvailableFenceForEachPresentationBuffer: 60250215
+@@ -7434,6 +7435,7 @@
+   Wdf_61976647: 61976647
+   Wdf_63096625: 63096625
+   WebAccountUPNFix: 50937614
++  WebAuthnHybridShutdown: 64831547
+   WebColorSpaces: 62126307
+   WerRejectAppContainerNonElevatedLaunch: 61932254
+   WerReportLimitImprovements: 62573130
+@@ -7978,6 +7980,7 @@
+   DisplayBugBundle_2703: 64372552
+   DisplayMux_ForceDriverFullSupport: 48160154
+   DisplayMux_ForceMuxFullSupport: 54920706
++  DisplayMux_SynchronousDiscovery: 64217548
+   DmaBssoFix: 61952700
+   Dplib_LockedPages_Underflow_Fix: 61855561
+   DrtmLogCleanup: 58846102
+@@ -8110,7 +8113,6 @@
+   IsoSessionPreviewApis: 62467647
+   IsoSessionV1Apis: 63553425
+   K2DecryptDataHintReEncryption: 61024633
+-  K2FixLastUsedPasskeyRegAccess: 61936779
+   K2FixWatsonIssues5D: 61544324
+   K2_Shell_Watson_7D: 62441042
+   KG_Skip_Launch_Without_VBS: 61200937
+@@ -8318,6 +8320,7 @@
+   SpeechRuntime_1_49_1_Narrator: 61869722
+   SpeechRuntime_1_49_1_VoiceAccess: 61869720
+   SpeechRuntime_1_49_1_VoiceTyping: 61869836
++  SspSetDisplayConfigBounds: 64735455
+   StateRepository_RPC_FindPackageDependency_bufferoverflow: 54473697
+   StateRepository_SQLiteConfigBeforeInitialize: 62383023
+   StopGeneratingBytecode: 41858629
+@@ -8436,6 +8439,7 @@
+   WordBreakerRITPFix: 48720827
+   WwanMbn2_Fix_GitRevokeRace: 61629285
+   WwanSvc_Fix_OutOfService_After_Hibernate_Resume: 61730783
++  Wwan_Test_ConfigTipTest: 60058828
+   XamlDiagnosticsRemoveVisualSubtreeHandleLeakFix: 63528282
+   XamlDiagnosticsTryGetVisualTreeParentHResultFix: 18649530
+   XamlDiagnosticsWeakRootFix: 63528294
